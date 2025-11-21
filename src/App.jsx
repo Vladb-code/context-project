@@ -13,6 +13,14 @@ const translations = {
     welcome: "Добро пожаловать",
     profile: "Твой профиль",
   },
+  zh: {
+    welcome: "欢迎",
+    profile: "您的个人资料",
+  },
+  de: {
+    welcome: "Willkommen",
+    profile: "Dein Profil",
+  },
 };
 
 const App = () => (

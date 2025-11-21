@@ -3,23 +3,24 @@ import { createContext, useState } from "react";
 const LanguageContext = createContext();
 
 const LanguageProvider = ({ children }) => {
-  const [language, setLanguage] = useState("en");
+  const [language, setLanguage] = useState("ru");
 
   const toggleMap = {
-    en: "ru",
-    ru: "en",
+    en: "en",
+    ru: "ru",
+    zh: "zh",
+    de: "de",
   };
 
   const toggleLanguage = () => {
-    setLanguage((language) => toggleMap[language]);
+    setLanguage((lang) => toggleMap[lang]);
   };
 
   return (
-    <LanguageContext.Provider value={{ language, toggleLanguage }}>
+    <LanguageContext.Provider value={{ language, toggleLanguage, setLanguage }}>
       {children}
     </LanguageContext.Provider>
   );
 };
-
 export default LanguageProvider;
 export { LanguageContext };
